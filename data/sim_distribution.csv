@@ -1,0 +1,13 @@
+usecase,count,mean,std,min,25%,50%,75%,max
+Ambient clinical documentation,10000.0,14.5,14.13,-8.29,-5.9,17.68,24.54,48.81
+Appointment no-show prediction,10000.0,8.43,3.58,-1.56,6.52,8.5,10.71,18.11
+Call-centre agent assist,10000.0,5.32,3.83,-2.07,3.65,5.68,7.79,15.66
+Claim denial prediction,10000.0,10.65,7.26,-3.63,7.6,11.46,15.42,29.6
+Coding and CDI assist,10000.0,10.89,7.22,-3.24,7.8,11.73,15.69,29.89
+Patient-access chatbot,10000.0,3.54,3.17,-2.59,1.98,3.75,5.58,12.87
+Prior-authorisation automation,10000.0,12.9,8.71,-4.79,9.71,14.24,18.65,33.56
+Radiology triage assist,10000.0,3.19,7.42,-6.48,-5.2,4.37,8.7,24.92
+Readmission risk outreach,10000.0,8.65,8.14,-3.5,2.71,9.56,14.31,31.79
+Sepsis early warning,10000.0,9.17,15.17,-6.87,-5.67,9.88,21.13,56.13
+Staffing and shift optimisation,10000.0,10.8,9.65,-3.89,3.6,12.22,17.61,36.04
+Supply-chain demand forecasting,10000.0,8.12,5.48,-2.33,5.49,8.69,11.77,22.79

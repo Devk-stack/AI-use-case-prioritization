@@ -1,0 +1,13 @@
+usecase,domain,expected_npv_m,p10_m,p90_m,prob_positive_pct,top5_pct,risk,months,ease,build_cost,rank
+Ambient clinical documentation,Clinical,14.5,-7.3,30.8,75.0,71.0,3,9,4.0,4.0,1
+Prior-authorisation automation,Revenue cycle,12.9,-3.8,22.6,85.0,70.0,2,6,6.0,2.5,2
+Coding and CDI assist,Revenue cycle,10.9,-2.6,19.3,85.0,58.0,2,6,6.0,1.5,3
+Staffing and shift optimisation,Operations,10.8,-3.4,22.6,75.0,57.0,3,8,4.333333333333333,2.0,4
+Claim denial prediction,Revenue cycle,10.6,-2.9,19.2,85.0,57.0,2,6,6.0,1.8,5
+Sepsis early warning,Clinical,9.2,-6.4,29.8,56.0,48.0,5,12,1.0,3.5,6
+Readmission risk outreach,Clinical,8.6,-3.1,18.8,75.0,45.0,3,8,4.333333333333333,1.5,7
+Appointment no-show prediction,Operations,8.4,4.8,12.8,95.0,29.0,1,4,7.666666666666666,0.8,8
+Supply-chain demand forecasting,Operations,8.1,-1.8,14.7,85.0,35.0,2,6,6.0,1.2,9
+Call-centre agent assist,Patient experience,5.3,-1.7,9.9,85.0,10.0,2,5,6.333333333333334,1.0,10
+Patient-access chatbot,Patient experience,3.5,-2.1,7.4,85.0,3.0,2,5,6.333333333333334,1.2,11
+Radiology triage assist,Clinical,3.2,-6.0,12.7,64.0,17.0,4,12,2.0,3.0,12
