@@ -17,7 +17,7 @@
 
 ![03 payback odds](charts/03_payback_odds.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/AI-use-case-prioritization/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **Top five by expected value:** Ambient clinical documentation, Prior-authorisation automation, Coding and CDI assist, Staffing and shift optimisation, Claim denial prediction.
@@ -29,9 +29,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Fund the top five first and stage-gate the rest.
 - Pilot high-risk clinical use cases only with a clinical champion and a validation plan.
 
-> **[Open the live dashboard](https://devk-stack.github.io/AI-use-case-prioritization/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_ranking.png)
 - Replace the illustrative assumptions with client estimates before committing budget.
 
 > **Data note:** Every input is an illustrative planning assumption, not client or industry data. The value is the method; replace the inputs to use it.
