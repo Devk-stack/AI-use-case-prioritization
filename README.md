@@ -1,5 +1,9 @@
 # AI use-case portfolio: where should a health system invest first?
 
+> **[Open the live dashboard](https://devk-stack.github.io/AI-use-case-prioritization/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_ranking.png)
+
 > **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
 
 ## The answer
